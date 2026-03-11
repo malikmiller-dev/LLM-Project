@@ -6,6 +6,11 @@ dist/
 wheels/
 *.egg-info
 .idea
+pyproject.toml
+.python-version
+
+
 # Virtual environments
 .venv
 .env
+uv.lock
